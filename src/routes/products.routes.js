@@ -1,0 +1,7 @@
+import { Router } from "express";
+import productsController from "../controllers/products.controller.js";
+const productRoutes = Router();
+
+productRoutes.get("/", productsController.getAllProducts);
+
+export default productRoutes;

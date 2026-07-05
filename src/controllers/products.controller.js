@@ -1,8 +1,8 @@
 import productsService from "../services/products.service.js";
 
-const getAllProducts = (req, res, next) => {
+const getAllProducts = async (req, res, next) => {
   try {
-    const products = productsService.getAllProducts();
+    const products = await productsService.getAllProducts();
 
     const users = res.status(200).json({
       success: true,
